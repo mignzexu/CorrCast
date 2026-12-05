@@ -18,7 +18,7 @@ python -m pip install -e .
 
 ### Necessary File
 
-[dataset & work_dirs(checkpoint)](https://pan.baidu.com/s/1Tip01I0QAoHtlJDu-jWHvA?pwd=stpa)
+[dataset & work_dirs(checkpoint)](https://pan.baidu.com/s/1PrkcPEnYS2c29wX_P4lZsQ?pwd=1590)
 
 Setting Position 📂:
 ```shell
